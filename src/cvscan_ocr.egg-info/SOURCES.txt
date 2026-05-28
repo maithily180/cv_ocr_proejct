@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+src/cv_ocr_project/__init__.py
+src/cv_ocr_project/cli.py
+src/cv_ocr_project/ocr.py
+src/cvscan_ocr.egg-info/PKG-INFO
+src/cvscan_ocr.egg-info/SOURCES.txt
+src/cvscan_ocr.egg-info/dependency_links.txt
+src/cvscan_ocr.egg-info/entry_points.txt
+src/cvscan_ocr.egg-info/requires.txt
+src/cvscan_ocr.egg-info/top_level.txt
+tests/test_cv_parser.py

@@ -1,0 +1,38 @@
+Metadata-Version: 2.4
+Name: cvscan-ocr
+Version: 0.1.0
+Summary: CVScan OCR extracts searchable text and structured profile details from CV PDFs and images
+Author: Your Name
+Keywords: cv,ocr,resume,pdf,searchable
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+Requires-Dist: Pillow>=10.0.1
+Requires-Dist: pypdfium2>=5.0.0
+Requires-Dist: pytesseract>=0.3.13
+Requires-Dist: rich>=13.0.0
+
+# CVScan OCR
+
+CVScan OCR is a small, production-ready starter project for turning CV PDFs and scanned resume images into searchable text and structured profile data.
+
+## Features
+
+- Accepts PDF and image input
+- Runs OCR on each page or image
+- Extracts email, phone, skills and summary clues
+- Outputs JSON for integration into dashboards, ATS tools, or CRM systems
+
+## Quick start
+
+```bash
+python -m pip install -e .
+cvscan path/to/cv.pdf --output results.json
+```
+
+## Example
+
+```bash
+cvscan sample_cv.pdf --output cv_summary.json
+```
+
+This project is intentionally lightweight and Git-friendly for a first release.

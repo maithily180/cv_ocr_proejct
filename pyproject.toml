@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cvvision-ocr"
+version = "0.1.0"
+description = "CVVision OCR is a computer vision and document-analysis pipeline for extracting searchable text from CVs, resumes, and scanned documents"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "Pillow>=10.0.1",
+  "pypdfium2>=5.0.0",
+  "pytesseract>=0.3.13",
+  "rich>=13.0.0",
+]
+authors = [{ name = "Your Name" }]
+keywords = ["computer vision", "ocr", "document analysis", "resume parsing", "pdf", "image preprocessing"]
+
+[project.scripts]
+visioncv = "cv_ocr_project.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

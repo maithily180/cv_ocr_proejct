@@ -1,0 +1,2 @@
+[console_scripts]
+cvscan = cv_ocr_project.cli:main
