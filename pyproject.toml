@@ -7,6 +7,7 @@ name = "cvvision-ocr"
 version = "0.1.0"
 description = "CVVision OCR is a computer vision and document-analysis pipeline for extracting searchable text from CVs, resumes, and scanned documents"
 readme = "README.md"
+license = { text = "MIT" }
 requires-python = ">=3.11"
 dependencies = [
   "Pillow>=10.0.1",

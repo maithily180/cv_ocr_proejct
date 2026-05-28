@@ -1,0 +1,2 @@
+[console_scripts]
+visioncv = cv_ocr_project.cli:main
